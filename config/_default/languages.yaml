@@ -1,0 +1,19 @@
+tr:
+  locale: tr-TR
+  label: Türkçe
+  weight: 1
+  title: 'Doç. Dr. Ahmet Üzer'
+en:
+  locale: en-US
+  label: English
+  weight: 2
+  title: 'Assoc. Prof. Ahmet Üzer, MD'
+  params:
+    hugoblox:
+      identity:
+        name: 'Assoc. Prof. Ahmet Üzer, MD'
+        organization: 'Afyonkarahisar Health Sciences University'
+        tagline: 'Psychiatrist & Psychotherapist'
+        description: 'Assoc. Prof. Ahmet Üzer, psychiatrist and faculty member at Afyonkarahisar Health Sciences University. Biography, publications and contact.'
+      copyright:
+        notice: '© {year} Ahmet Üzer. All rights reserved.'

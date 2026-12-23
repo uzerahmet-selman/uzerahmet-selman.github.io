@@ -1,0 +1,7 @@
+{{/* Tek yayın satırı: yazar adı kalın, DOI varsa başlık DOI'ye bağlı. */}}
+{{ $p := .Params }}
+<li class="mb-4 leading-relaxed">
+  {{ replaceRE `Üzer A\.` `<strong>Üzer A.</strong>` (htmlEscape $p.authors_text) | safeHTML }} ({{ .Date.Format "2006" }}).
+  {{ with $p.doi }}<a class="underline text-primary-700 dark:text-primary-300" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">{{ $.Title }}</a>{{ else }}{{ .Title }}{{ end }}{{ if not (findRE `[?!.]$` .Title) }}.{{ end }}
+  <em>{{ $p.publication }}</em>{{ with $p.volume }}, {{ . }}{{ end }}{{ with $p.issue }}{{ if $p.volume }}({{ . }}){{ else }}, ({{ . }}){{ end }}{{ end }}{{ with $p.pages }}, {{ replace . "-" "–" }}{{ end }}.
+</li>

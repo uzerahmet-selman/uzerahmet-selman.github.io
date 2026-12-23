@@ -1,0 +1,19 @@
+# Hugo Blox'ta eksik veya İngilizce kalan arayüz metinleri
+toggle_navigation: Menüyü aç/kapat
+home: Anasayfa
+close: Kapat
+languages: Diller
+theme_selector: Görünüm
+theme_light: Açık
+theme_dark: Koyu
+theme_auto: Otomatik
+education: Eğitim
+experience: Deneyim
+about_me: Hakkımda
+present: Günümüz
+more_pages: Tümünü gör
+more_publications: Tüm yayınlar
+page_not_found: Sayfa bulunamadı
+404_recommendations: "Bunlardan birini mi arıyordunuz?"
+published_with: "{hugoblox} ile hazırlanmıştır."
+back_to_top: Başa dön

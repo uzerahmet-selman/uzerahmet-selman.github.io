@@ -1,0 +1,25 @@
+imports:
+  - path: github.com/HugoBlox/kit/modules/blox
+
+mounts:
+  # Dile özel sayfalar
+  - source: content/tr
+    target: content
+    sites: {matrix: {languages: [tr]}}
+  - source: content/en
+    target: content
+    sites: {matrix: {languages: [en]}}
+  # Yayınlar: tek kaynak, iki dilde de görünür
+  - source: content/publications
+    target: content/publications
+    sites: {matrix: {languages: [tr, en]}}
+  - source: layouts
+    target: layouts
+  - source: assets
+    target: assets
+  - source: data
+    target: data
+  - source: i18n
+    target: i18n
+  - source: static
+    target: static

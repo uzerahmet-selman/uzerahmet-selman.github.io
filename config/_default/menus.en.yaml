@@ -1,0 +1,5 @@
+main:
+  - {name: Home, url: /, weight: 10}
+  - {name: Biography, pageRef: /biography, weight: 20}
+  - {name: Publications, pageRef: /publications, weight: 30}
+  - {name: Contact, pageRef: /contact, weight: 40}

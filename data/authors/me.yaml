@@ -1,0 +1,46 @@
+# Türkçe profil. İngilizcesi: data/en/authors/me.yaml
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: "Doç. Dr. Ahmet Üzer"
+  given: Ahmet
+  family: Üzer
+role: "Psikiyatrist & Psikoterapist"
+affiliations:
+  - name: "Afyonkarahisar Sağlık Bilimleri Üniversitesi, Ruh Sağlığı ve Hastalıkları Anabilim Dalı"
+links:
+  - {icon: hero/envelope, url: "mailto:ahmet.uzer@afsu.edu.tr", label: E-posta}
+  - {icon: brands/linkedin, url: "https://www.linkedin.com/in/ahmet-%C3%BCzer-0000b989/", label: LinkedIn}
+  - {icon: brands/instagram, url: "https://www.instagram.com/dr.ahmetuzer", label: Instagram}
+bio: |
+  Afyonkarahisar Sağlık Bilimleri Üniversitesi Tıp Fakültesi, Psikiyatri Anabilim Dalı'nda öğretim üyesi ve anabilim dalı başkanı olarak görev yapan bir akademisyen ve tıp hekimiyim. 2009 yılında İstanbul Üniversitesi İstanbul Tıp Fakültesi'nden mezun oldum ve psikiyatri alanındaki uzmanlık eğitimimi 2014 yılında İstanbul Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi'nde tamamladım.
+
+  Akademik araştırmalarım ve klinik uzmanlığım ağırlıklı olarak duygudurum bozuklukları, intihar davranışı, kronobiyoloji ve davranışsal bağımlılıklar üzerine odaklanmaktadır. Klinik pratiğimde tanı ve tedavi hizmetlerini sürdürürken, tıp öğrencilerine eğitim veriyor ve tez danışmanlıklarını yürütüyorum.
+experience:
+  - role: "Öğretim Üyesi (Doç. Dr.), Anabilim Dalı Başkanı"
+    org: "Afyonkarahisar Sağlık Bilimleri Üniversitesi Tıp Fakültesi"
+    start: 2023-01-01
+    end: "Günümüz"
+    summary: "Anabilim dalı başkanlığı ve öğretim üyeliği kapsamında idari süreçlerin yönetimi, poliklinik hizmetleri, tıp öğrencilerinin eğitimi ve lisansüstü tez danışmanlığı sorumluluklarını üstlenmekte; psikiyatrik bozukluklar üzerine akademik çalışmalarımı sürdürmekteyim."
+  - role: "Doktor Öğretim Üyesi"
+    org: "Afyonkarahisar Sağlık Bilimleri Üniversitesi Tıp Fakültesi"
+    start: 2017-01-01
+    end: 2023-01-01
+  - role: "Psikiyatri Uzmanı"
+    org: "Hitit Üniversitesi Çorum Erol Olçok Eğitim ve Araştırma Hastanesi"
+    start: 2014-01-01
+    end: 2017-01-01
+    summary: "Psikiyatri kliniğinde uzman hekim olarak görev yaparak psikiyatrik rahatsızlıkların teşhis, tedavi ve takip süreçlerini yürüttüm."
+education:
+  - degree: "Tıpta Uzmanlık, Psikiyatri"
+    institution: "İstanbul Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi"
+    start: 2009-01-01
+    end: 2014-01-01
+    year: "2009–2014"
+    summary: "Uzmanlık tezi: obstrüktif uyku apne sendromlu hastaların uykululuk, yorgunluk ve depresyon düzeylerinin polisomnografik değişkenlerle ilişkisi."
+  - degree: "Tıp Doktoru"
+    institution: "İstanbul Üniversitesi İstanbul Tıp Fakültesi"
+    start: 2003-01-01
+    end: 2009-01-01
+    year: "2003–2009"

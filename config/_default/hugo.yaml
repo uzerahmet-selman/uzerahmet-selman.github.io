@@ -1,0 +1,28 @@
+title: 'Doç. Dr. Ahmet Üzer'
+baseURL: 'https://drahmetuzer.com/'
+defaultContentLanguage: tr
+defaultContentLanguageInSubdir: false
+removePathAccents: true
+enableRobotsTXT: true
+enableEmoji: false
+disableAliases: false   # eski adresleri (/yay-nlar, /i-leti-im) yenilerine yönlendirir
+build:
+  writeStats: true
+outputs:
+  home: [HTML]
+  section: [HTML]
+imaging:
+  resampleFilter: lanczos
+  quality: 90
+  anchor: smart
+  hint: picture
+timeout: 600000
+taxonomies: {}
+disableKinds: [taxonomy, term, RSS]
+buildFuture: true   # ileri tarihli yayınlar da görünsün
+markup:
+  _merge: deep
+security:
+  _merge: deep
+sitemap:
+  _merge: deep

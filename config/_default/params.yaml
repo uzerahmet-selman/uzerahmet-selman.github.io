@@ -1,0 +1,38 @@
+hugoblox:
+  schema: "2.0"
+  identity:
+    name: "Doç. Dr. Ahmet Üzer"
+    organization: "Afyonkarahisar Sağlık Bilimleri Üniversitesi"
+    type: person
+    tagline: "Psikiyatrist & Psikoterapist"
+    description: "Doç. Dr. Ahmet Üzer - Afyonkarahisar Sağlık Bilimleri Üniversitesi Psikiyatri Anabilim Dalı. Biyografi, yayınlar ve iletişim."
+  theme:
+    mode: light
+    pack: "default"
+    colors:
+      primary: "#23508c"
+      secondary: "#3b9cc4"
+      neutral: "slate"
+  typography:
+    pack: "system"     # Google Fonts kullanılmaz; bkz. assets/css/custom.css
+  layout:
+    radius: "md"
+    spacing: "comfortable"
+    avatar_shape: circle
+  header:
+    enable: true
+    style: navbar
+    sticky: true
+    align: right
+    search: false
+    theme_toggle: true
+    theme_picker: false
+    language_switcher: true
+  footer:
+    style: minimal
+    language_switcher: false
+  copyright:
+    notice: "© {year} Ahmet Üzer. Tüm hakları saklıdır."
+  content:
+    citations:
+      style: apa

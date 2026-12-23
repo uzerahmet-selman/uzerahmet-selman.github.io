@@ -1,0 +1,45 @@
+# English profile. Turkish: data/authors/me.yaml
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: "Assoc. Prof. Ahmet Üzer, MD"
+  given: Ahmet
+  family: Üzer
+role: "Psychiatrist & Psychotherapist"
+affiliations:
+  - name: "Afyonkarahisar Health Sciences University, Department of Psychiatry"
+links:
+  - {icon: hero/envelope, url: "mailto:ahmet.uzer@afsu.edu.tr", label: Email}
+  - {icon: brands/linkedin, url: "https://www.linkedin.com/in/ahmet-%C3%BCzer-0000b989/", label: LinkedIn}
+  - {icon: brands/instagram, url: "https://www.instagram.com/dr.ahmetuzer", label: Instagram}
+bio: |
+  I am a physician and academic serving as a faculty member and Head of the Department of Psychiatry at Afyonkarahisar Health Sciences University Faculty of Medicine. I graduated from Istanbul University, Istanbul Faculty of Medicine in 2009 and completed my psychiatry residency at Istanbul Erenköy Mental Health and Neurological Diseases Training and Research Hospital in 2014.
+
+  My research and clinical work focus mainly on mood disorders, suicidal behavior, chronobiology, and behavioral addictions. Alongside diagnosis and treatment in clinical practice, I teach medical students and supervise theses.
+experience:
+  - role: "Associate Professor, Head of Department"
+    org: "Afyonkarahisar Health Sciences University Faculty of Medicine"
+    start: 2023-01-01
+    summary: "As head of department and faculty member, I am responsible for administration, outpatient services, medical student education, and thesis supervision, and I continue my research on psychiatric disorders."
+  - role: "Assistant Professor"
+    org: "Afyonkarahisar Health Sciences University Faculty of Medicine"
+    start: 2017-01-01
+    end: 2023-01-01
+  - role: "Psychiatrist"
+    org: "Hitit University Çorum Erol Olçok Training and Research Hospital"
+    start: 2014-01-01
+    end: 2017-01-01
+    summary: "Diagnosis, treatment, and follow-up of psychiatric disorders as a specialist physician in the psychiatry clinic."
+education:
+  - degree: "Residency in Psychiatry"
+    institution: "Istanbul Erenköy Mental Health and Neurological Diseases Training and Research Hospital"
+    start: 2009-01-01
+    end: 2014-01-01
+    year: "2009–2014"
+    summary: "Thesis: the relationship of sleepiness, fatigue, and depression levels with polysomnographic variables in patients with obstructive sleep apnea syndrome."
+  - degree: "Doctor of Medicine (MD)"
+    institution: "Istanbul University, Istanbul Faculty of Medicine"
+    start: 2003-01-01
+    end: 2009-01-01
+    year: "2003–2009"
