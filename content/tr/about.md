@@ -9,19 +9,17 @@ sections:
       text: |-
         # Hakkımda
 
-        Doç. Dr. Ahmet Üzer, Afyonkarahisar Sağlık Bilimleri Üniversitesi (AFSÜ) Tıp Fakültesi'nde öğretim üyesi ve Psikiyatri Anabilim Dalı başkanıdır.
+        Doç. Dr. Ahmet Üzer, Afyonkarahisar Sağlık Bilimleri Üniversitesi (AFSÜ) Tıp Fakültesinde öğretim üyesi ve Psikiyatri Anabilim Dalı Başkanıdır.
 
-        Tıbbı İstanbul Tıp Fakültesi'nde okudu, psikiyatri uzmanlığını Erenköy'de aldı. Üç yıl Çorum'da çalıştı, 2017'de Afyonkarahisar'a geldi. Burada psikiyatri hastalarının tedavi süreçlerini yönetti, tıp öğrencilerine ders verdi, uzmanlık öğrencisi yetiştirdi, tez danışmanlığı yaptı.
+        Tıp eğitimini İstanbul Tıp Fakültesinde tamamladı, psikiyatri uzmanlığını Erenköy’de aldı. Üç yıl Çorum’da çalıştıktan sonra 2017’de Afyonkarahisar’a geldi. Burada psikiyatri hastalarının tedavi süreçlerini yönetiyor, tıp öğrencilerine ders veriyor, uzmanlık öğrencileri yetiştiriyor ve tez danışmanlığı yapıyor.
 
-        Akademik çalışmalarını duygudurum bozuklukları, intihar davranışı, kronobiyoloji ve davranışsal bağımlılıklar üzerinde yoğunlaştırdı. Kabul ve Kararlılık Terapisi'ne (ACT) de ilgi duydu.
+        Akademik çalışmalarını duygudurum bozuklukları, intihar davranışı, kronobiyoloji ve davranışsal bağımlılıklar üzerine yoğunlaştırıyor; Kabul ve Kararlılık Terapisi’ne (ACT) de ilgi duyuyor.
 
-        Araştırmayı, okumayı, en çok da keşfetmeyi sevdi. Hayret ve hayranlık hallerine sevdalandı. Zamanda kaybolunca kendini farklı dünyalarda, hülyalarda buldu; ama aramayı, sormayı bırakmamaya çalıştı.
+        Araştırmayı, okumayı, en çok da keşfetmeyi seviyor. Hayret ve hayranlık hâllerine sevdalı. Zamanda kaybolduğunda kendini farklı dünyalarda, hülyalarda buluyor ama aramayı ve sormayı hiç bırakmamaya çalışıyor.
 
-        Pratik olmayı, hızı sevdi; ama ağır olmaya çalıştı. Bazen yoruldu. Heyecanı zaman zaman sönse de işinde heyecanlı olmayı sevdi.
+        Pratik olmayı, hızı seviyor ama ağırbaşlı olmaya da gayret ediyor. Bazen yoruluyor. Heyecanı zaman zaman sönse de işine duyduğu heyecanı hep diri tutmak istiyor.
 
-        Geometriye âşıktı, yatkındı da; ama o alanda yürüme cesareti gösteremedi. Futbol oynamayı çok sevdi. Fotoğraf çekmeyi de sevdi: deklanşöre basıp anı yakalamayı, belki de hızlı yaşarken kaçırdığı anı.
-
-        > Ruh sağlığında iyileşme, bilimsel bilginin derinliği ve insani bağın samimiyetiyle başlar.
+        Geometriye âşık, yatkın da ama o alanda yürüme cesaretini gösterememiş. Futbol oynamayı çok seviyor. Fotoğraf çekmeyi de seviyor; deklanşöre basıp anı yakalamayı, belki de hızlı yaşarken kaçırdığı o anı…
   - block: resume-experience
     content:
       username: me

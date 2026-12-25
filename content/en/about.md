@@ -11,17 +11,15 @@ sections:
 
         Ahmet Üzer, MD, is an associate professor and head of the Department of Psychiatry at Afyonkarahisar Health Sciences University (AFSU) Faculty of Medicine.
 
-        He studied medicine at Istanbul Faculty of Medicine and trained in psychiatry at Erenköy. After three years in Çorum, he came to Afyonkarahisar in 2017. There he has managed the treatment of psychiatric patients, taught medical students, trained psychiatry residents and supervised theses.
+        He completed his medical education at Istanbul Faculty of Medicine and trained in psychiatry at Erenköy. After working in Çorum for three years, he came to Afyonkarahisar in 2017. Here he manages the treatment of psychiatric patients, teaches medical students, trains psychiatry residents and supervises theses.
 
-        His academic work has focused on mood disorders, suicidal behavior, chronobiology and behavioral addictions. He has also taken an interest in Acceptance and Commitment Therapy (ACT).
+        He focuses his academic work on mood disorders, suicidal behavior, chronobiology and behavioral addictions, and is also interested in Acceptance and Commitment Therapy (ACT).
 
-        He has always loved research, reading and, most of all, discovery. He has always been drawn to wonder and awe. Lost in time, he has found himself in other worlds, in daydreams, but he has tried not to stop searching and asking.
+        He loves research, reading and, most of all, discovery. He is in love with wonder and awe. When he gets lost in time he finds himself in other worlds, in daydreams, but he tries never to stop searching and asking.
 
-        He has liked being practical and fast, but has tried to take things slowly. Sometimes he has grown tired. Even when his excitement has faded, he has liked to be excited about his work.
+        He likes being practical and fast, but also strives to be measured and composed. Sometimes he gets tired. Even if his excitement fades from time to time, he wants to keep his enthusiasm for his work alive.
 
-        He was in love with geometry, and had a gift for it, but he couldn't find the courage to follow that path. He loved playing football. He has loved taking photographs too: pressing the shutter and catching the moment, perhaps the one he missed while living fast.
-
-        > Recovery in mental health begins with the depth of scientific knowledge and the sincerity of human connection.
+        He is in love with geometry, and has a gift for it, but never found the courage to follow that path. He loves playing football. He also loves taking photographs: pressing the shutter and catching the moment, perhaps that very moment he missed while living fast…
   - block: resume-experience
     content:
       username: me
