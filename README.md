@@ -8,8 +8,7 @@ Doç. Dr. Ahmet Üzer'in Türkçe/İngilizce akademik sitesi. Hugo + [Hugo Blox]
 |---|---|
 | Unvan, tanıtım, deneyim, eğitim, sosyal medya | `data/authors/me.yaml` (TR), `data/en/authors/me.yaml` (EN) |
 | Yayınlar (iki dilde ortak) | `content/publications/` - her yayın bir dosya |
-| Hakkımda sayfasının tam metni (anasayfadaki ilk paragraf `me.yaml` içinde) | `content/tr/about.md`, `content/en/about.md` |
-| Biyografi metni | `content/tr/biography.md`, `content/en/biography.md` |
+| Hakkımda sayfası (anasayfadaki kısa tanıtım `me.yaml` içinde) | `content/tr/about.md`, `content/en/about.md` |
 | Telefon, adres, randevu | `content/{tr,en}/_index.md` ve `content/{tr,en}/contact.md` |
 | Fotoğraf | `assets/media/authors/me.jpg` |
 | Renkler | `config/_default/params.yaml` |

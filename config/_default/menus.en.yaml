@@ -1,6 +1,5 @@
 main:
-  - {name: About, pageRef: /about, weight: 5}   # sol üstte, adın yanında (custom.css)
   - {name: Home, url: /, weight: 10}
-  - {name: Biography, pageRef: /biography, weight: 20}
+  - {name: About, pageRef: /about, weight: 20}
   - {name: Publications, pageRef: /publications, weight: 30}
   - {name: Contact, pageRef: /contact, weight: 40}
