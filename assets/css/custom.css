@@ -13,3 +13,24 @@ html:root{
 /* Anasayfa profil bölümündeki fazla dikey boşluğu azaltır */
 .resume-biography{padding-top:4rem!important;padding-bottom:2rem!important}
 .resume-biography .mb-16{margin-bottom:0!important}
+/* Fotoblog kartı: fotoğraf + ilk iki satır */
+.fotoblog-card{display:block;margin-bottom:2.5rem}
+.fotoblog-card-img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:.5rem}
+.fotoblog-card-body{display:block;padding-top:.9rem}
+.fotoblog-card-title{display:block;font-family:var(--hb-font-heading);font-weight:700;font-size:1.5rem;line-height:1.3}
+.fotoblog-card-text{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:.5rem;opacity:.8}
+.fotoblog-card-more{display:block;margin-top:.6rem;font-weight:600;text-decoration:underline}
+@media (min-width:768px){
+  .fotoblog-card{display:grid;grid-template-columns:3fr 2fr;gap:2rem;align-items:center}
+  .fotoblog-card-body{padding-top:0}
+}
+/* Anasayfa: son fotoblog yazısı geniş ekranda profilin sağında, darda altında */
+.home-profile{position:relative;max-width:80rem;margin:0 auto}
+.home-fotoblog{padding:0 1.5rem;max-width:56rem;margin:0 auto}
+.home-fotoblog .fotoblog-card-title{font-size:1.2rem}
+@media (min-width:1280px){
+  .home-fotoblog{position:absolute;top:4rem;right:1rem;width:15.5rem;padding:0;margin:0}
+  .home-fotoblog .fotoblog-card{display:block;margin:0}
+  .home-fotoblog .fotoblog-card-body{padding-top:.9rem}
+  .home-profile .bio-text{max-width:33.5rem}
+}

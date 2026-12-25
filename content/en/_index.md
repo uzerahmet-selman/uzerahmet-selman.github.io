@@ -2,9 +2,11 @@
 title: ''
 type: landing
 sections:
-  - block: resume-biography-3
+  - block: profile-fotoblog   # resume-biography-3 + sağda son fotoblog yazısı
     content:
       username: me
+      photo_title: "Photoblog"
+      more_text: "Read more"
     design:
       name: {size: sm}
       avatar: {size: large, shape: circle}

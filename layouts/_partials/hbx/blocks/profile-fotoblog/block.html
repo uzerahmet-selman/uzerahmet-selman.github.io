@@ -1,0 +1,10 @@
+{{/* Hugo Blox'un resume-biography-3 bloğu + son fotoblog yazısı (geniş ekranda sağda, darda altta) */}}
+{{ $c := .wcBlock.content }}
+<div class="home-profile">
+  {{ partial "hbx/blocks/resume-biography-3/block.html" . }}
+  {{ range first 1 (where site.RegularPages "Section" "fotoblog").ByDate.Reverse }}
+  <aside class="home-fotoblog" aria-label="{{ $c.photo_title }}">
+    {{ partial "fotoblog-card.html" (dict "page" . "more_text" $c.more_text) }}
+  </aside>
+  {{ end }}
+</div>

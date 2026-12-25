@@ -9,6 +9,7 @@ Doç. Dr. Ahmet Üzer'in Türkçe/İngilizce akademik sitesi. Hugo + [Hugo Blox]
 | Unvan, tanıtım, deneyim, eğitim, sosyal medya | `data/authors/me.yaml` (TR), `data/en/authors/me.yaml` (EN) |
 | Yayınlar (iki dilde ortak) | `content/publications/` - her yayın bir dosya |
 | Hakkımda sayfası (anasayfadaki kısa tanıtım `me.yaml` içinde) | `content/tr/about.md`, `content/en/about.md` |
+| Fotoblog yazıları (en yenisi anasayfada sağda da görünür) | `content/{tr,en}/fotoblog/`, fotoğraflar `assets/media/fotoblog/` |
 | Telefon, adres, randevu | `content/{tr,en}/_index.md` ve `content/{tr,en}/contact.md` |
 | Fotoğraf | `assets/media/authors/me.jpg` |
 | Renkler | `config/_default/params.yaml` |
@@ -32,6 +33,10 @@ category: sci
 ```
 
 `category`: `sci`, `esci`, `diger-dergi`, `bildiri` veya `kitap`. Bilinmeyen alanı satırıyla birlikte silin. Listede yalnızca yıl görünür.
+
+## Yeni fotoblog yazısı eklemek
+
+`content/tr/fotoblog/` ve `content/en/fotoblog/` içindeki `doymak-ve-aramak.md` dosyasını örnek alın. `title`, `date`, `url`, `photo`, `photo_alt` alanlarını değiştirin; `translationKey` iki dilde aynı olsun. Fotoğrafı yüklemeden önce konum bilgisini (EXIF) silin.
 
 ## Bu depoya asla koymayın
 

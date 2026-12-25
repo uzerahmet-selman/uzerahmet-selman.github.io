@@ -1,0 +1,5 @@
+{{/* page: yazı; w: genişlik; class. Fotoğraf assets/media altındadır */}}
+{{ with resources.Get (path.Join "media" $.page.Params.photo) }}
+  {{ $i := . }}{{ if gt .Width $.w }}{{ $i = .Resize (printf "%dx webp q85" $.w) }}{{ end }}
+  <img src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" alt="{{ $.page.Params.photo_alt }}" class="{{ $.class }}">
+{{ else }}{{ errorf "Fotoblog fotoğrafı bulunamadı: %s" .page.File.Path }}{{ end }}

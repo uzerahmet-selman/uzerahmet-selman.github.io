@@ -1,0 +1,9 @@
+{{/* Fotoğraf + yazının ilk iki satırı; tamamı tıklanınca açılır */}}
+<a class="fotoblog-card" href="{{ .page.RelPermalink }}">
+  {{ partial "fotoblog-image.html" (dict "page" .page "w" 900 "class" "fotoblog-card-img") }}
+  <span class="fotoblog-card-body">
+    <span class="fotoblog-card-title">{{ .page.Title }}</span>
+    <span class="fotoblog-card-text">{{ .page.Plain | truncate 320 }}</span>
+    <span class="fotoblog-card-more">{{ .more_text }} →</span>
+  </span>
+</a>

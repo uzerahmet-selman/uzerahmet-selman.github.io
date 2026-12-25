@@ -1,0 +1,8 @@
+{{/* Bütün fotoblog yazıları, yeniden eskiye */}}
+{{ $c := .wcBlock.content }}
+<div class="max-w-5xl mx-auto px-6">
+  <h1 class="mb-10 text-4xl font-bold text-gray-900 dark:text-white">{{ $c.title }}</h1>
+  {{ range (where site.RegularPages "Section" "fotoblog").ByDate.Reverse }}
+    {{ partial "fotoblog-card.html" (dict "page" . "more_text" $c.more_text) }}
+  {{ end }}
+</div>

@@ -2,4 +2,5 @@ main:
   - {name: Home, url: /, weight: 10}
   - {name: About, pageRef: /about, weight: 20}
   - {name: Publications, pageRef: /publications, weight: 30}
+  - {name: Photoblog, pageRef: /fotoblog, weight: 35}
   - {name: Contact, pageRef: /contact, weight: 40}

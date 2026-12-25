@@ -2,4 +2,5 @@ main:
   - {name: Anasayfa, url: /, weight: 10}
   - {name: Hakkımda, pageRef: /about, weight: 20}
   - {name: Yayınlar, pageRef: /publications, weight: 30}
+  - {name: Fotoblog, pageRef: /fotoblog, weight: 35}
   - {name: İletişim, pageRef: /contact, weight: 40}

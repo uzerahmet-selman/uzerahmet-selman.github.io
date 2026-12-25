@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="max-w-4xl mx-auto px-6">
+  {{ partial "fotoblog-image.html" (dict "page" . "w" 1600 "class" "w-full h-auto rounded-lg") }}
+  <div class="max-w-2xl mx-auto">
+    <h1 class="mt-10 text-4xl font-bold text-gray-900 dark:text-white">{{ .Title }}</h1>
+    <p class="mt-3 mb-8 text-gray-500 dark:text-gray-400">{{ .Date | time.Format ":date_long" }}</p>
+    <div class="prose prose-lg dark:prose-invert text-gray-800 dark:text-gray-200">{{ .Content }}</div>
+    {{ with .CurrentSection }}<p class="mt-10"><a class="underline font-semibold text-primary-700 dark:text-primary-300" href="{{ .RelPermalink }}">← {{ .Title }}</a></p>{{ end }}
+  </div>
+</article>
+{{ end }}
