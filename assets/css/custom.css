@@ -13,3 +13,8 @@ html:root{
 /* Anasayfa profil bölümündeki fazla dikey boşluğu azaltır */
 .resume-biography{padding-top:4rem!important;padding-bottom:2rem!important}
 .resume-biography .mb-16{margin-bottom:0!important}
+/* Menüdeki ilk sekmeyi (Hakkımda) sol üste, adın yanına alır; diğerleri sağda kalır */
+@media (min-width:1024px){
+  #nav-menu{flex:1 1 auto;margin-left:1.5rem}
+  #nav-menu>li:first-child{margin-right:auto}
+}

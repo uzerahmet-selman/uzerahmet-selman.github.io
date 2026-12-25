@@ -1,4 +1,5 @@
 main:
+  - {name: Hakkımda, pageRef: /about, weight: 5}   # sol üstte, adın yanında (custom.css)
   - {name: Anasayfa, url: /, weight: 10}
   - {name: Biyografi, pageRef: /biography, weight: 20}
   - {name: Yayınlar, pageRef: /publications, weight: 30}
