@@ -13,6 +13,6 @@ translationKey: doymak-ve-aramak
 
 Peki ya ruhumuz? İşte o, hâlâ bu kadim şehrin sokaklarında ve gökyüzünde kendine bir karşılık arıyor.
 
-Belki de mesele varmak değil, yolda kalabilmektir. Şehrin kalbindeki Mevlevihaneli Mevlevi Camii’nin kapısında yazdığı gibi:
+Belki de mesele varmak değil, yolda kalabilmektir. Şehrin kalbindeki Mevlevi (Türbe) Camii’nin kapısında yazdığı gibi:
 
 > Bulanlar, ancak arayanlardır.

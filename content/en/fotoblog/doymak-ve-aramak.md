@@ -13,6 +13,6 @@ They say a person mingles with the soil not of the place where they were born, b
 
 And our souls? They are still looking for an answer of their own in the streets and the sky of this ancient city.
 
-Perhaps the point is not to arrive but to be able to stay on the road. As it is written on the door of the Mevlevi Mosque, with its Mevlevi lodge, in the heart of the city:
+Perhaps the point is not to arrive but to be able to stay on the road. As it is written on the door of the Mevlevi (Türbe) Mosque in the heart of the city:
 
 > Only those who seek will find.
