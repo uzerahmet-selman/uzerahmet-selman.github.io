@@ -13,8 +13,4 @@ They say a person mingles with the soil not of the place where they were born, b
 
 And our souls? They are still looking for an answer of their own in the streets and the sky of this ancient city.
 
-Perhaps the point is not to arrive but to be able to stay on the road. As it is written on the wall of that tiny Mevlevi lodge inside the Türbe Mosque, in the heart of the city:
-
-> Those who find are only those who seek.
-
-Watching the sunset beneath the flag on top of Karahisar Castle, one understands: this city has given us not only a home, but also a quiet stop where our search will never end.
+Perhaps the point is not to arrive but to be able to stay on the road. As it is written on the door of the Mevlevi Mosque, with its Mevlevi lodge, in the heart of the city: “Those who find are only those who seek.”
