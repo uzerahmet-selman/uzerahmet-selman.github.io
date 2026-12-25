@@ -33,4 +33,5 @@ html:root{
   .home-fotoblog .fotoblog-card{display:block;margin:0}
   .home-fotoblog .fotoblog-card-body{padding-top:.9rem}
   .home-profile .bio-text{max-width:33.5rem}
+  .home-profile .grid .grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:33.75rem}   /* eğitim kartları ikişerli */
 }

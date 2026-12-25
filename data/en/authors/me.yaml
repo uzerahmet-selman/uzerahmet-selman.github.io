@@ -41,3 +41,11 @@ education:
     start: 2003-01-01
     end: 2009-01-01
     year: "2003–2009"
+  - degree: "Uşak Science High School"
+    start: 2000-01-01
+    end: 2003-01-01
+    year: "2000–2003"
+  - degree: "Sekine Evren Anatolian High School"
+    start: 1996-01-01
+    end: 2000-01-01
+    year: "1996–2000"
