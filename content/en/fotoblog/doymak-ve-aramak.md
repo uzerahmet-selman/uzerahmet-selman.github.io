@@ -9,7 +9,7 @@ translationKey: doymak-ve-aramak
 
 For an important part of my life, my path brought me to the foot of this steep rock. When I settled here with my family and children, we had in mind those famous, cold stories told about the city’s freezing winters. Yet life sometimes undoes, on its own calendar, the things people repeat by word of mouth. In the years after we came, it hardly ever snowed in Afyon in winter; instead we gathered generous, sunny days, with the sky dressed in golden clouds just as in this frame.
 
-They say a person mingles with the soil not of the place where they were born, but of the place where they were fed. We were not born here, but here we were fed. On these streets where our children grew up we found the reward of our labor, our table was blessed, and at the very least our stomachs were full.
+When a person stays longer in the place that feeds them than in the place where they were born, its soil seems to mingle with them. For years, we were fed here. On these streets where our children grew up we worked, we breathed, we grew tired; we shared our friends’ tables.
 
 And our souls? They are still looking for an answer of their own in the streets and the sky of this ancient city.
 
