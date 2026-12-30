@@ -5,5 +5,7 @@ date: 2021-01-29   # yıl gösterilir; gün yalnızca sıralama içindir
 publication: "Anatolian Clinic Journal of Medical Sciences"
 volume: "26"
 issue: "3"
+pages: "249-258"
+doi: "10.21673/anadoluklin.860677"
 category: diger-dergi
 ---

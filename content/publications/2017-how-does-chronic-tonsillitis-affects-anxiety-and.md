@@ -5,5 +5,6 @@ date: 2017-01-30   # yıl gösterilir; gün yalnızca sıralama içindir
 publication: "Medical Journal of Islamic World Academy of Sciences"
 volume: "25"
 issue: "3"
+pages: "89-92"
 category: diger-dergi
 ---
